@@ -45,7 +45,7 @@ More than anything, this is a course where participants *do* things: from start 
 
 **Quizzes & Participation**. At various times during the semester participants are asked to write on topics that have been covered in the preceding weeks. The writing is sometimes on paper (usually individually) and sometimes it is on the whiteboard either with a group or to a group. The focus is not on neither correctness nor exactness but simply on talking your way through a problem. The assignments may include pseudo-code (and/or code) as well as comments that explain not only the code but the concepts and methods at stake. E.g., if a step in the overall workflow removes stopwords, participants are expected to explain how and why this is occurring.
 
-*Evaluation Criteria*
+## Evaluation Criteria
 
 This independent study will be focused on working in interactive notebooks made possible by the Jupyter framework. All work will be done and kept in Jupyter notebooks, and one of the goals of the study is to familiarize participants with better practices.
 

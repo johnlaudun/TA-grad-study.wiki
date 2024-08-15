@@ -39,7 +39,7 @@ We will, as time permits and inclination and interest suggests, read broadly fro
 
 This course requires the use of **Python** and that participants are able to install libraries and other resources as needed. Much of this package management can be handled by **mini conda**, a package manager accessed through the CLI, so it is expected that participants are comfortable with their operating system’s terminal or command shell interface. (More advanced participants will perhaps want to edit their config files.) We will use Jupyter notebooks both for their ease of use but also for their ability to create complete documentation solutions: all assignments will be Jupyter notebooks. Code for the class is maintained on a **GitHub** repo, and participants will commit their own code to a course repo designed to make it easy for others to see their work.
 
-# Assignments
+## Assignments
 
 More than anything, this is a course where participants *do* things: from start to finish, the course is a series of activities designed to give you a sense of how to think about texts when you are doing *your* *work*. While we begin with some toy corpora to expose you to ideas and issues associated with text analytics, the goal of the course is to have you develop a corpus of your own, either individually or collaboratively, to perform some analysis, and to report your findings in a clear and cogent fashion. (See section on criteria below for details on how assignments are graded.)
 

@@ -35,7 +35,7 @@ Jacob Perkins, author of *Python 3 Text Processing with NLTK 3 Cookbook*, has de
 
 We will, as time permits and inclination and interest suggests, read broadly from corpus linguistics, corpus stylistics, information and data science. Successful participation requires that you keep up with the reading.
 
-# Setup
+## Setup
 
 This course requires the use of **Python** and that participants are able to install libraries and other resources as needed. Much of this package management can be handled by **mini conda**, a package manager accessed through the CLI, so it is expected that participants are comfortable with their operating system’s terminal or command shell interface. (More advanced participants will perhaps want to edit their config files.) We will use Jupyter notebooks both for their ease of use but also for their ability to create complete documentation solutions: all assignments will be Jupyter notebooks. Code for the class is maintained on a **GitHub** repo, and participants will commit their own code to a course repo designed to make it easy for others to see their work.
 
